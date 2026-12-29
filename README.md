@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Giovanna Ribas dos Reis, Software Developer, Data and Automation, Design" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-en.webp">
+  <img src="assets/banner-light-en.webp" alt="Giovanna Reis, Software Engineer" width="100%">
 </picture>
 
 <p align="center"><b>Software Engineering Student &nbsp;&middot;&nbsp; Software Developer</b></p>
